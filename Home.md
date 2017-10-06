@@ -1,49 +1,48 @@
-Welcome to the SkillSetForSDETInJavaEcoSystem wiki!
+# Skill Set For SDET In Java EcoSystem
 
-Java Language Related
-     Core Java
+## Java Language Related
+*  Core Java
 
-Unit Testing Frame Works Like: 
-     TestNG
-     JUnit
+## Unit Testing Frame Works Like: 
+*  TestNG
+*  JUnit
 
-CI/Build Automation Tools:
-     Ant
-     Maven
-     Jenkins
+## CI/Build Automation Tools:
+*  Ant
+*  Maven
+*  Jenkins
 
-Code Quality Measurement Tools:
-     Sonar
-     Find Bugs
+## Code Quality Measurement Tools:
+*  Sonar
+*  Find Bugs
 
-API Automation Tools
-     Jmeter
-     Open Source SOAPUI
-     Commercial READY API
-     Sahi Pro
-     Selenium Web Driver
+## API Automation Tools
+* Jmeter
+* Open Source SOAPUI
+* Commercial READY API
+* Sahi Pro
+* Selenium Web Driver
 
-Exposure on:
-     Open Source Load Testing Tools
-        Jmeter
-        Gatling
+## Exposure on Open Source Load Testing Tools
+* Jmeter
+* Gatling
 
-SOA Related
-     REST API’s
-     REST API Test Strategies
-     GUI Automation Framework Development and Maintenance
+## SOA Related
+*  REST API’s
+*  REST API Test Strategies
+*  GUI Automation Framework Development and Maintenance
 
-Scripting Knowledge:
-     Groovy Scripting
-     JavaScript
-     Shell Scripting
+## Scripting Knowledge:
+*  Groovy Scripting
+*  JavaScript
+*  Shell Scripting
 
-Working Knowledge
-     Knowledge About Continuous Integration 
-     Open Source API Automation Frameworks like: REST Assured
-     Version Control systems Like: SVN/CVS/MS Source Safe
+## Working Knowledge
+*   Knowledge About Continuous Integration 
+*   Open Source API Automation Frameworks like: REST Assured
+*   Version Control systems Like: SVN/CVS/MS Source Safe
 
-Data Formats:
-     XML
-     JSON
-     YAML
+## Data Formats:
+*  XML
+*  JSON
+*  YAML
