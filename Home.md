@@ -42,7 +42,7 @@
 *   Open Source API Automation Frameworks like: REST Assured
 *   Version Control systems Like: SVN/CVS/MS Source Safe
 
-## Data Formats:
+## Data Exchange Formats:
 *  XML
 *  JSON
 *  YAML
